@@ -3,7 +3,7 @@ local Build = loadstring(game:HttpGet("https://raw.githubusercontent.com/Spoofer
 
 local UI = Build({
     Title = "Spoof Hub, by SpooferedGuy",
-    ScriptName = "SpoofHub - Movement",
+    ScriptName = "SpoofHub - Evade",
 })
 
 local MovementTab = UI.CreateTab("Movement🏃")
